@@ -1,0 +1,3 @@
+model,fit_group,converged,speed_sd,response_sd,qx,qy_fixed,horizon
+physical,pooled,true,111.1533182440718,1.0000000000000002,NaN,NaN,NaN
+kalman,pooled,true,NaN,105.21189250254353,0.010000000000000014,100.0,1.6453454973745547

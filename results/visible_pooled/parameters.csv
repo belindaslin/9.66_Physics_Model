@@ -1,0 +1,3 @@
+model,fit_group,converged,response_sd_px,speed_sd_px_s,qx,qy_fixed,horizon_s,observation_sd_fixed
+physical,pooled,True,106.2817976528641,61.421715524408754,,,,
+kalman,pooled,True,105.2103084377434,,0.038619646762033694,100.0,1.6453438827270852,2.0

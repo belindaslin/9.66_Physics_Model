@@ -1,0 +1,14 @@
+physical done
+kalman done
+   model    group    n  heldout_loglik_per_trial    rmse_px  observed_within_sd_px  predicted_within_sd_px
+  kalman  E1 line 1339                 -6.436322 135.669048              68.259781              114.793876
+  kalman E1 shelf 1344                 -5.934099  89.090955              42.798322              114.945693
+  kalman  E2 line 1343                 -6.147755 110.264632              48.376563              114.996651
+  kalman E2 shelf 1444                 -5.876935  82.052101              44.263376              114.798761
+physical  E1 line 1339                 -6.682525 170.614907              68.259781              133.314957
+physical E1 shelf 1344                 -6.007962  88.838971              42.798322              127.482492
+physical  E2 line 1343                 -6.499949 153.463454              48.376563              133.530549
+physical E2 shelf 1444                 -5.929679  73.179824              44.263376              127.367454
+   model fit_group  converged  response_sd_px  speed_sd_px_s   qx  qy_fixed  horizon_s  observation_sd_fixed
+physical    pooled       True      106.281789      61.421706  NaN       NaN        NaN                   NaN
+  kalman    pooled       True      105.212487            NaN 0.01     100.0   1.645346                   2.0
